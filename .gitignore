@@ -1,0 +1,11 @@
+*.jar
+*.zip
+RefAgent/tools/
+RefAgent/evosuite/
+RefAgent/evaluation-pipeline/tools/
+RefAgent/tmp/acm-target/
+RefAgent/tmp/java-refactoring-project/
+.idea/
+__pycache__/
+*.pyc
+.env
